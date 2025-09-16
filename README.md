@@ -7,3 +7,6 @@
 
 ## Descripción del proyecto:
 Un sitio web destinado a ofrecer los eventos culturales del momento en el marco de fechas del Mundial de Futbol 2026. 
+
+## Carpetas (15/09/2025)
+De momento tenemos los endpoints del backend en la carpeta "Backend". 
