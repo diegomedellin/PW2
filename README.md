@@ -10,3 +10,6 @@ Un sitio web destinado a ofrecer los eventos culturales del momento en el marco 
 
 ## Carpetas (15/09/2025)
 De momento tenemos los endpoints del backend en la carpeta "Backend". 
+
+## Carpetas (13/10/2025)
+La carpeta con el Frontend ha sido agregada, para este se utilizó Angular. 
